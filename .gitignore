@@ -1,0 +1,17 @@
+.env
+*.pem
+*.key
+.aws/
+.azure/
+kubeconfig*
+*.kubeconfig
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+reports/
+resource.txt
+*.log
+__pycache__/
+.venv/
+node_modules/
